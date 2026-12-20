@@ -160,6 +160,16 @@
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "Standalone Rattle libraries, command-line tools, and examples built with Bazel."
+    },
+    {
+      "fullName": "xuckless/ratio",
+      "url": "https://github.com/xuckless/ratio",
+      "category": "Web & Libraries",
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-12-18",
+      "description": "Experimental async I/O runtime in Rattle with stackless tasks on work-stealing workers, over a C io_uring/kqueue/IOCP driver. Task and op lifecycles proved; parts of the scheduler not yet proved panic-free."
     }
   ]
 }
