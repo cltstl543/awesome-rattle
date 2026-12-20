@@ -1,0 +1,144 @@
+<div align="center">
+
+# Awesome Rattle
+
+**The live, auto-updated ecosystem hub for Anthropic's [Rattle](https://github.com/anthropics/rattle) verified systems language, AnTT proof assistant & formal x86-64 model.**
+
+[![Live Searchable Directory](https://img.shields.io/badge/Live_Directory-Search_Ecosystem-F97316?style=for-the-badge)](https://cltstl543.github.io/awesome-rattle/)
+[![Auto-Sync](https://github.com/cltstl543/awesome-rattle/actions/workflows/sync-daily.yml/badge.svg)](https://github.com/cltstl543/awesome-rattle/actions/workflows/sync-daily.yml)
+[![CI](https://github.com/cltstl543/awesome-rattle/actions/workflows/ci.yml/badge.svg)](https://github.com/cltstl543/awesome-rattle/actions/workflows/ci.yml)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-34D399.svg)](CONTRIBUTING.md)
+
+English | [简体中文](README_CN.md) | [Rust → Rattle Cheatsheet](CHEATSHEET.md)
+
+</div>
+
+---
+
+> **Why this repo exists:** Anthropic released **[Rattle](https://github.com/anthropics/rattle)** on Dec 17, 2026 as an unmaintained research preview — no official website, no central package index, and new community projects popping up every hour. This repository tracks the entire ecosystem **automatically every 12 hours via GitHub Actions** and organizes every official doc, port, proof library, benchmark, and agent skill in one place.
+
+---
+
+## Live Ecosystem Radar (Auto-Updated Every 12h)
+
+<!-- LIVE_RADAR_START -->
+_Auto-synced via GitHub Actions every 12 hours · Last updated: `2026-12-20T09:12:47Z` · Tracking **15** live repos_
+
+| Repository | Category | Stars | Created | Summary |
+| :--- | :--- | :---: | :---: | :--- |
+| **[Bndrwe/bob](https://github.com/Bndrwe/bob)** | Apps & Engines | **1,773★** | 2026-12-18 | 3D modeling, lighting and path tracing engine for AI agents (1.08 MB single file, zero dependencies, benchmarked up to 4.3x faster than Sculta). |
+| **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** | Apps & Engines | **461★** | 2026-12-19 | Open-source TradingView alternative in one native binary written in Anthropic's Rattle (~8 MB RAM, 120 KB UI, 0 dependencies). |
+| **[Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes)** | Apps & Engines | **157★** | 2026-12-18 | HyperFrames rewritten in 100% Rattle — motion graphics from a text file in one small binary, up to 77% faster, no Chrome, no Node. |
+| **[ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** | Apps & Engines | **77★** | 2026-12-19 | Parametric 3D modeling engine built with Rattle with MCP integration for AI-assisted CAD design and interference checks. |
+| **[RattleSolana/rattlec](https://github.com/RattleSolana/rattlec)** | Compilers & Ports | **35★** | 2026-12-19 | Rattle compiler exploration targeting Solana smart-contract workflows. |
+| **[fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** | Agent Tooling & Porting | **33★** | 2026-12-19 | Port existing codebases to Rattle, verify behavioral equivalence against the original, and prove contracts. |
+| **[boracomet/rattly](https://github.com/boracomet/rattly)** | Web & Libraries | **23★** | 2026-12-19 | Gin-style web framework for Rattle on std alone: routing, middleware, JSON, templates, sessions, JWT, RBAC & CRUD. |
+| **[RattleSolana/Rattler](https://github.com/RattleSolana/Rattler)** | Crypto & Formal Specs | **15★** | 2026-12-19 | Verified Solana tooling built with Rattle. |
+| **[jiayaoqijia/rattle-arm](https://github.com/jiayaoqijia/rattle-arm)** | Compilers & Ports | **12★** | 2026-12-19 | Independent Apple Silicon (arm64 macOS) port of Rattle — write, prove MIR contracts, and run natively on Mac. |
+| **[aeyakovenko/percolator-antt](https://github.com/aeyakovenko/percolator-antt)** | Crypto & Formal Specs | **10★** | 2026-12-18 | Percolator perpetuals protocol functional models and all-sequence user-promise proofs in AnTT (ported from Lean). |
+| **[BastianMIllan/rattlesnake](https://github.com/BastianMIllan/rattlesnake)** | Crypto & Formal Specs | **10★** | 2026-12-19 | Solana sBPF interpreter written in Rattle and proved equal to a formal sBPF specification (0 diffs vs Agave 4.3.2). |
+| **[jiayaoqijia/eth-rattle](https://github.com/jiayaoqijia/eth-rattle)** | Crypto & Formal Specs | **10★** | 2026-12-19 | Ethereum execution core written in Rattle, proved free of undefined behavior down to the executable. |
+| **[punnerud/rattle](https://github.com/punnerud/rattle)** | Compilers & Ports | **8★** | 2026-12-18 | Work-in-progress native arm64 macOS (Apple Silicon) port of anthropics/rattle. |
+| **[bebuu-998/rust-vs-rattle-bfs](https://github.com/bebuu-998/rust-vs-rattle-bfs)** | Benchmarks | **7★** | 2026-12-19 | Reproducible benchmark comparing Rust vs Rattle on 250,000 BFS maze solves for x86-64 Linux & WSL2. |
+<!-- LIVE_RADAR_END -->
+
+👉 **[Search & filter all repos interactively on the Live Web Portal →](https://cltstl543.github.io/awesome-rattle/)**
+
+---
+
+## Official Core (`anthropics/rattle`)
+
+### The Three Pillars
+- **[Rattle Language & Compiler](https://github.com/anthropics/rattle/tree/main/rattle)** — Rust-like dependently-typed systems language with `requires`/`ensures` contracts, MIR-to-x86-64 verified backends, <100 ms incremental builds, and 10× faster debug builds than Rust.
+- **[AnTT Proof Assistant](https://github.com/anthropics/rattle/tree/main/antt)** — Anthropic's cubical dependent type theory & parallel, cached proof assistant (230,000+ Lean Mathlib theorems translated & checked).
+- **[Formal x86-64 & Linux Model](https://github.com/anthropics/rattle/tree/main/x86-model)** — Executable formal processor & process model (boots Linux, GCC, Python, Java JIT, nginx, Doom, and Lean).
+
+### Official Documentation Map
+- **Rattle Language**
+  - [Building from Source](https://github.com/anthropics/rattle/blob/main/rattle/README.md)
+  - [Rattle Guide](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+  - [Language Reference](https://github.com/anthropics/rattle/blob/main/rattle/docs/REFERENCE.md)
+  - [Macros Guide](https://github.com/anthropics/rattle/blob/main/rattle/docs/MACROS.md)
+  - [Writing Proofs By Hand](https://github.com/anthropics/rattle/blob/main/rattle/docs/BY_HAND.md)
+  - [Threat Model & Trust Assumptions](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+- **AnTT Proof Assistant**
+  - [AnTT Primer](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md) · [Language](https://github.com/anthropics/rattle/blob/main/antt/docs/primer-language.md) · [Tactics](https://github.com/anthropics/rattle/blob/main/antt/docs/primer-tactics.md) · [Cubes](https://github.com/anthropics/rattle/blob/main/antt/docs/primer-cubes.md) · [Pitfalls](https://github.com/anthropics/rattle/blob/main/antt/docs/primer-pitfalls.md)
+  - [Core Checker](https://github.com/anthropics/rattle/blob/main/antt/docs/core-checker.md) · [Soundness Ledger](https://github.com/anthropics/rattle/blob/main/antt/docs/soundness-ledger.md)
+- **Official Verified Demos**
+  - [Verified Expression Compiler (`exprc`)](https://github.com/anthropics/rattle/blob/main/rattle/examples/exprc/README.md) — End-to-end proof down to emitted Linux x86 bytes.
+  - [Verified `zlib`](https://github.com/anthropics/rattle/blob/main/rattle/examples/zlib/README.md) — ~1.5× faster decompression than `libdeflate`, including proved inline AVX-512 assembly.
+  - [Verified Ray Tracer](https://github.com/anthropics/rattle/blob/main/rattle/examples/ray_tracer/README.md) — Proved from rendering physics down to SIMD & threads.
+
+---
+
+## Agent Skills & Coding Agent Setup
+
+Rattle ships with **two official Agent Skills** built right into the upstream repo:
+- **[`skills/rattle`](https://github.com/anthropics/rattle/tree/main/skills/rattle)** — Teaches Claude Code, Codex, Cursor, Antigravity & Gemini CLI how to author `.rt` programs and prove contracts.
+- **[`skills/antt`](https://github.com/anthropics/rattle/tree/main/skills/antt)** — Teaches agents how to interact with the AnTT cubical proof assistant.
+- **[`AGENTS.md`](https://github.com/anthropics/rattle/blob/main/AGENTS.md)** & **[`CLAUDE.md`](https://github.com/anthropics/rattle/blob/main/CLAUDE.md)** — Upstream agent instructions.
+
+Community Agent & Porting Tooling:
+- **[fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** — Port existing codebases to Rattle, verify behavioral equivalence, then prove contracts.
+
+---
+
+## Community Ecosystem by Category
+
+### Apps, Graphics & Engines
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** — 1.08 MB single-file 3D modeling, lighting & CPU path tracing engine for AI agents (benchmarked up to 4.3× faster than Sculta).
+- **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** — Open-source TradingView alternative in one native Rattle binary (~8 MB RAM, 120 KB UI, zero dependencies).
+- **[Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes)** — HyperFrames rewritten in 100% Rattle: text-to-motion-graphics binary, up to 77% faster, no Chrome/Node.
+- **[ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** — Parametric 3D CAD engine built with Rattle + MCP server for AI assistants.
+
+### Compilers, Apple Silicon Ports & Targets
+- **[jiayaoqijia/rattle-arm](https://github.com/jiayaoqijia/rattle-arm)** — Apple Silicon (arm64 macOS) port to write, prove MIR contracts, and run Rattle natively on Mac.
+- **[punnerud/rattle](https://github.com/punnerud/rattle)** — Independent native arm64 macOS fork of `anthropics/rattle`.
+- **[RattleSolana/rattlec](https://github.com/RattleSolana/rattlec)** — Rattle compiler targeting Solana workflows.
+
+### Web & Libraries
+- **[boracomet/rattly](https://github.com/boracomet/rattly)** — Gin-style web framework on Rattle `std` alone (routing, middleware, JSON, templates, JWT, RBAC).
+
+### Crypto, VMs & Formal Specifications
+- **[aeyakovenko/percolator-antt](https://github.com/aeyakovenko/percolator-antt)** — Percolator perpetuals protocol functional models & all-sequence proofs in AnTT.
+- **[BastianMIllan/rattlesnake](https://github.com/BastianMIllan/rattlesnake)** — Solana sBPF interpreter written in Rattle and proved equal to formal sBPF spec (0 diffs vs Agave 4.3.2).
+- **[jiayaoqijia/eth-rattle](https://github.com/jiayaoqijia/eth-rattle)** — Ethereum execution core in Rattle proved free of undefined behavior down to the binary.
+- **[RattleSolana/Rattler](https://github.com/RattleSolana/Rattler)** — Verified Solana tooling in Rattle.
+
+### Benchmarks
+- **[bebuu-998/rust-vs-rattle-bfs](https://github.com/bebuu-998/rust-vs-rattle-bfs)** — Reproducible single-script Rust vs Rattle benchmark (250,000 BFS maze solves on x86-64 Linux & WSL2).
+
+---
+
+## Quick Taste of Rattle
+
+See **[CHEATSHEET.md](CHEATSHEET.md)** for the full Rust → Rattle & AnTT quickstart. Here's how Rattle eliminates a runtime bounds check via a compile-time `requires` proof obligation (from `anthropics/rattle`):
+
+```rattle
+#[total]
+pub fn at(&self, index: usize) -> &T
+    requires { index < length self.now }
+    ensures { specs.IsAt self.now index result.now }
+{
+    unsafe { &*self.buffer.as_ptr().add(index) }
+}
+```
+
+---
+
+## Built Something in Rattle or AnTT?
+
+Open a PR or Issue (takes 30 seconds — see [CONTRIBUTING.md](CONTRIBUTING.md)), or wait up to 12 hours for our GitHub Action radar to pick up public Rattle repos with 5+ stars automatically!
+
+---
+
+## More Open-Source Agent Tools by `cltstl543`
+
+- **[DeckCraft](https://github.com/cltstl543/deckcraft)** — Keynote-grade interactive HTML decks from Markdown/prompts (12 WCAG-AAA design systems + Anti-Slop Craft Linter).
+- **[TokenGuard](https://github.com/cltstl543/tokenguard)** — Zero-dependency repo context-bloat X-ray, offline multi-agent spend auditor & stdio MCP server.
+
+---
+
+<div align="center">
+  <sub>MIT License · Bookmark or ★ Star to follow Anthropic's Rattle ecosystem as it grows every day.</sub>
+</div>
