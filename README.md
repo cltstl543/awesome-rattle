@@ -22,24 +22,24 @@ English | [简体中文](README_CN.md) | [Rust → Rattle Cheatsheet](CHEATSHEET
 ## Live Ecosystem Radar (Auto-Updated Every 12h)
 
 <!-- LIVE_RADAR_START -->
-_Auto-synced via GitHub Actions every 12 hours · Last updated: `2026-12-20T09:12:47Z` · Tracking **15** live repos_
+_Auto-synced via GitHub Actions every 12 hours · Last updated: `2026-12-20T09:21:29Z` · Tracking **15** live repos_
 
 | Repository | Category | Stars | Created | Summary |
 | :--- | :--- | :---: | :---: | :--- |
 | **[Bndrwe/bob](https://github.com/Bndrwe/bob)** | Apps & Engines | **1,773★** | 2026-12-18 | 3D modeling, lighting and path tracing engine for AI agents (1.08 MB single file, zero dependencies, benchmarked up to 4.3x faster than Sculta). |
-| **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** | Apps & Engines | **461★** | 2026-12-19 | Open-source TradingView alternative in one native binary written in Anthropic's Rattle (~8 MB RAM, 120 KB UI, 0 dependencies). |
-| **[Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes)** | Apps & Engines | **157★** | 2026-12-18 | HyperFrames rewritten in 100% Rattle — motion graphics from a text file in one small binary, up to 77% faster, no Chrome, no Node. |
-| **[ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** | Apps & Engines | **77★** | 2026-12-19 | Parametric 3D modeling engine built with Rattle with MCP integration for AI-assisted CAD design and interference checks. |
+| **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** | Apps & Engines | **482★** | 2026-12-19 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. |
+| **[Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes)** | Apps & Engines | **158★** | 2026-12-18 | HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node. |
+| **[ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle)** | Apps & Engines | **78★** | 2026-12-19 | Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference. |
 | **[RattleSolana/rattlec](https://github.com/RattleSolana/rattlec)** | Compilers & Ports | **35★** | 2026-12-19 | Rattle compiler exploration targeting Solana smart-contract workflows. |
-| **[fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** | Agent Tooling & Porting | **33★** | 2026-12-19 | Port existing codebases to Rattle, verify behavioral equivalence against the original, and prove contracts. |
-| **[boracomet/rattly](https://github.com/boracomet/rattly)** | Web & Libraries | **23★** | 2026-12-19 | Gin-style web framework for Rattle on std alone: routing, middleware, JSON, templates, sessions, JWT, RBAC & CRUD. |
+| **[fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** | Agent Tooling & Porting | **33★** | 2026-12-19 | Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic. |
+| **[boracomet/rattly](https://github.com/boracomet/rattly)** | Web & Libraries | **23★** | 2026-12-19 | 🐍 A Gin-style web framework for Rattle: routing, middleware, JSON, templates, sessions, JWT, RBAC and CRUD on std alone. Early stage, contributions welcome. |
 | **[RattleSolana/Rattler](https://github.com/RattleSolana/Rattler)** | Crypto & Formal Specs | **15★** | 2026-12-19 | Verified Solana tooling built with Rattle. |
-| **[jiayaoqijia/rattle-arm](https://github.com/jiayaoqijia/rattle-arm)** | Compilers & Ports | **12★** | 2026-12-19 | Independent Apple Silicon (arm64 macOS) port of Rattle — write, prove MIR contracts, and run natively on Mac. |
-| **[aeyakovenko/percolator-antt](https://github.com/aeyakovenko/percolator-antt)** | Crypto & Formal Specs | **10★** | 2026-12-18 | Percolator perpetuals protocol functional models and all-sequence user-promise proofs in AnTT (ported from Lean). |
-| **[BastianMIllan/rattlesnake](https://github.com/BastianMIllan/rattlesnake)** | Crypto & Formal Specs | **10★** | 2026-12-19 | Solana sBPF interpreter written in Rattle and proved equal to a formal sBPF specification (0 diffs vs Agave 4.3.2). |
-| **[jiayaoqijia/eth-rattle](https://github.com/jiayaoqijia/eth-rattle)** | Crypto & Formal Specs | **10★** | 2026-12-19 | Ethereum execution core written in Rattle, proved free of undefined behavior down to the executable. |
-| **[punnerud/rattle](https://github.com/punnerud/rattle)** | Compilers & Ports | **8★** | 2026-12-18 | Work-in-progress native arm64 macOS (Apple Silicon) port of anthropics/rattle. |
-| **[bebuu-998/rust-vs-rattle-bfs](https://github.com/bebuu-998/rust-vs-rattle-bfs)** | Benchmarks | **7★** | 2026-12-19 | Reproducible benchmark comparing Rust vs Rattle on 250,000 BFS maze solves for x86-64 Linux & WSL2. |
+| **[jiayaoqijia/rattle-arm](https://github.com/jiayaoqijia/rattle-arm)** | Compilers & Ports | **11★** | 2026-12-19 | Rattle for Apple silicon: write, prove and run Rattle programs natively on a Mac. An independent research port; proofs cover the MIR, not the arm64 executable |
+| **[aeyakovenko/percolator-antt](https://github.com/aeyakovenko/percolator-antt)** | Crypto & Formal Specs | **10★** | 2026-12-18 | Percolator perps protocol: functional models + all-sequence user-promise proofs in AnTT (the proof assistant from anthropics/rattle; no Rattle-language code). Port of percolator-lean, ABI-compatible layouts. Experimental, unaudited. |
+| **[BastianMIllan/rattlesnake](https://github.com/BastianMIllan/rattlesnake)** | Crypto & Formal Specs | **10★** | 2026-12-19 | A Solana sBPF interpreter, written in Rattle and proved equal to a formal sBPF specification. 0 differences against Agave 4.3.2; faster than Agave's own interpreter. |
+| **[jiayaoqijia/eth-rattle](https://github.com/jiayaoqijia/eth-rattle)** | Crypto & Formal Specs | **10★** | 2026-12-19 | An Ethereum execution core in Rattle, proved to have no undefined behavior, down to its executable |
+| **[punnerud/rattle](https://github.com/punnerud/rattle)** | Compilers & Ports | **8★** | 2026-12-18 | Rattle ported to native arm64 macOS (Apple Silicon), work in progress. Fork of anthropics/rattle. |
+| **[bebuu-998/rust-vs-rattle-bfs](https://github.com/bebuu-998/rust-vs-rattle-bfs)** | Benchmarks | **7★** | 2026-12-19 | One BFS maze solver, two compilers. Compare Rust and Rattle on the same 250,000 solves with a single Bash script for x86-64 Linux and WSL2. |
 <!-- LIVE_RADAR_END -->
 
 👉 **[Search & filter all repos interactively on the Live Web Portal →](https://cltstl543.github.io/awesome-rattle/)**
