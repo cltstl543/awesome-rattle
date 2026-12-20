@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T09:21:29Z",
+  "updatedAt": "2026-12-20T12:09:05Z",
   "repos": [
     {
       "fullName": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "category": "Official",
-      "stars": 22654,
-      "forks": 1635,
+      "stars": 23320,
+      "forks": 1705,
       "language": "Rust",
       "createdAt": "2026-12-17",
       "description": "Official research preview of Rattle (Rust-like dependently-typed verified systems language), AnTT cubical proof assistant, and formal x86-64 Linux model."
@@ -25,17 +25,17 @@
       "fullName": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
       "category": "Apps & Engines",
-      "stars": 482,
-      "forks": 59,
+      "stars": 678,
+      "forks": 90,
       "language": "HTML",
       "createdAt": "2026-12-19",
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
     },
     {
       "fullName": "Bndrwe/andrewframes",
       "url": "https://github.com/Bndrwe/andrewframes",
       "category": "Apps & Engines",
-      "stars": 158,
+      "stars": 167,
       "forks": 11,
       "language": "Shell",
       "createdAt": "2026-12-18",
@@ -45,8 +45,8 @@
       "fullName": "ShuaixinHuang/sculta-rattle",
       "url": "https://github.com/ShuaixinHuang/sculta-rattle",
       "category": "Apps & Engines",
-      "stars": 78,
-      "forks": 5,
+      "stars": 97,
+      "forks": 6,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference."
@@ -55,8 +55,8 @@
       "fullName": "RattleSolana/rattlec",
       "url": "https://github.com/RattleSolana/rattlec",
       "category": "Compilers & Ports",
-      "stars": 35,
-      "forks": 1,
+      "stars": 37,
+      "forks": 2,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Rattle compiler exploration targeting Solana smart-contract workflows."
@@ -65,8 +65,8 @@
       "fullName": "fatihuzuntas/rattle-anything",
       "url": "https://github.com/fatihuzuntas/rattle-anything",
       "category": "Agent Tooling & Porting",
-      "stars": 33,
-      "forks": 4,
+      "stars": 37,
+      "forks": 5,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic."
@@ -85,8 +85,8 @@
       "fullName": "RattleSolana/Rattler",
       "url": "https://github.com/RattleSolana/Rattler",
       "category": "Crypto & Formal Specs",
-      "stars": 15,
-      "forks": 1,
+      "stars": 17,
+      "forks": 2,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Verified Solana tooling built with Rattle."
@@ -95,7 +95,7 @@
       "fullName": "jiayaoqijia/rattle-arm",
       "url": "https://github.com/jiayaoqijia/rattle-arm",
       "category": "Compilers & Ports",
-      "stars": 11,
+      "stars": 12,
       "forks": 0,
       "language": "Rust",
       "createdAt": "2026-12-19",
@@ -105,7 +105,7 @@
       "fullName": "aeyakovenko/percolator-antt",
       "url": "https://github.com/aeyakovenko/percolator-antt",
       "category": "Crypto & Formal Specs",
-      "stars": 10,
+      "stars": 11,
       "forks": 5,
       "language": "Python",
       "createdAt": "2026-12-18",
@@ -135,7 +135,7 @@
       "fullName": "punnerud/rattle",
       "url": "https://github.com/punnerud/rattle",
       "category": "Compilers & Ports",
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
       "language": "Rust",
       "createdAt": "2026-12-18",
@@ -150,6 +150,16 @@
       "language": "Shell",
       "createdAt": "2026-12-19",
       "description": "One BFS maze solver, two compilers. Compare Rust and Rattle on the same 250,000 solves with a single Bash script for x86-64 Linux and WSL2."
+    },
+    {
+      "fullName": "johnpyp/rattle-libs",
+      "url": "https://github.com/johnpyp/rattle-libs",
+      "category": "Apps & Engines",
+      "stars": 7,
+      "forks": 0,
+      "language": "Python",
+      "createdAt": "2026-12-19",
+      "description": "Standalone Rattle libraries, command-line tools, and examples built with Bazel."
     }
   ]
 }
