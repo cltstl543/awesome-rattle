@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T03:25:27Z",
+  "updatedAt": "2026-12-21T20:39:23Z",
   "repos": [
     {
       "fullName": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "category": "Official",
-      "stars": 26284,
-      "forks": 2030,
+      "stars": 29125,
+      "forks": 2353,
       "language": "Rust",
       "createdAt": "2026-12-17",
       "description": "Official research preview of Rattle (Rust-like dependently-typed verified systems language), AnTT cubical proof assistant, and formal x86-64 Linux model."
@@ -25,18 +25,28 @@
       "fullName": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
       "category": "Apps & Engines",
-      "stars": 1045,
-      "forks": 151,
+      "stars": 1245,
+      "forks": 174,
       "language": "HTML",
       "createdAt": "2026-12-19",
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
     },
     {
+      "fullName": "codejunkie99/zerochrome",
+      "url": "https://github.com/codejunkie99/zerochrome",
+      "category": "Crypto & Formal Specs",
+      "stars": 298,
+      "forks": 25,
+      "language": "Python",
+      "createdAt": "2026-12-20",
+      "description": "Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (30.6x vs Remotion), 47.83 ms 1080p still, 9.25 MiB RAM, 502/502 AnTT proofs."
+    },
+    {
       "fullName": "Bndrwe/andrewframes",
       "url": "https://github.com/Bndrwe/andrewframes",
       "category": "Apps & Engines",
-      "stars": 189,
-      "forks": 12,
+      "stars": 206,
+      "forks": 15,
       "language": "Shell",
       "createdAt": "2026-12-18",
       "description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node."
@@ -45,17 +55,27 @@
       "fullName": "ShuaixinHuang/sculta-rattle",
       "url": "https://github.com/ShuaixinHuang/sculta-rattle",
       "category": "Apps & Engines",
-      "stars": 145,
-      "forks": 10,
+      "stars": 189,
+      "forks": 17,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference."
     },
     {
+      "fullName": "RitOnchain/terminal-zero",
+      "url": "https://github.com/RitOnchain/terminal-zero",
+      "category": "Apps & Engines",
+      "stars": 86,
+      "forks": 12,
+      "language": "HTML",
+      "createdAt": "2026-12-20",
+      "description": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API keys."
+    },
+    {
       "fullName": "RattleSolana/rattlec",
       "url": "https://github.com/RattleSolana/rattlec",
       "category": "Compilers & Ports",
-      "stars": 44,
+      "stars": 46,
       "forks": 5,
       "language": "Rust",
       "createdAt": "2026-12-19",
@@ -65,21 +85,11 @@
       "fullName": "fatihuzuntas/rattle-anything",
       "url": "https://github.com/fatihuzuntas/rattle-anything",
       "category": "Agent Tooling & Porting",
-      "stars": 42,
+      "stars": 43,
       "forks": 8,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic."
-    },
-    {
-      "fullName": "RitOnchain/terminal-zero",
-      "url": "https://github.com/RitOnchain/terminal-zero",
-      "category": "Apps & Engines",
-      "stars": 39,
-      "forks": 5,
-      "language": "HTML",
-      "createdAt": "2026-12-20",
-      "description": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API keys."
     },
     {
       "fullName": "boracomet/rattly",
@@ -95,8 +105,8 @@
       "fullName": "RattleSolana/Rattler",
       "url": "https://github.com/RattleSolana/Rattler",
       "category": "Crypto & Formal Specs",
-      "stars": 23,
-      "forks": 5,
+      "stars": 24,
+      "forks": 6,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Verified Solana tooling built with Rattle."
@@ -105,18 +115,38 @@
       "fullName": "jiayaoqijia/rattle-arm",
       "url": "https://github.com/jiayaoqijia/rattle-arm",
       "category": "Compilers & Ports",
-      "stars": 17,
+      "stars": 18,
       "forks": 0,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Rattle for Apple silicon: write, prove and run Rattle programs natively on a Mac. An independent research port; proofs cover the MIR, not the arm64 executable"
     },
     {
+      "fullName": "nanogenomic/anti-rattle",
+      "url": "https://github.com/nanogenomic/anti-rattle",
+      "category": "Apps & Engines",
+      "stars": 18,
+      "forks": 2,
+      "language": "Python",
+      "createdAt": "2026-12-21",
+      "description": ""
+    },
+    {
+      "fullName": "punnerud/rattle-macos",
+      "url": "https://github.com/punnerud/rattle-macos",
+      "category": "Compilers & Ports",
+      "stars": 17,
+      "forks": 3,
+      "language": "Rust",
+      "createdAt": "2026-12-18",
+      "description": "Rattle ported to native arm64 macOS (Apple Silicon), work in progress. Fork of anthropics/rattle."
+    },
+    {
       "fullName": "jiayaoqijia/eth-rattle",
       "url": "https://github.com/jiayaoqijia/eth-rattle",
       "category": "Crypto & Formal Specs",
       "stars": 14,
-      "forks": 2,
+      "forks": 3,
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "An Ethereum execution core in Rattle, proved to have no undefined behavior, down to its executable"
@@ -135,7 +165,7 @@
       "fullName": "aeyakovenko/percolator-antt",
       "url": "https://github.com/aeyakovenko/percolator-antt",
       "category": "Crypto & Formal Specs",
-      "stars": 12,
+      "stars": 13,
       "forks": 6,
       "language": "Python",
       "createdAt": "2026-12-18",
@@ -145,11 +175,21 @@
       "fullName": "johnpyp/rattle-libs",
       "url": "https://github.com/johnpyp/rattle-libs",
       "category": "Apps & Engines",
-      "stars": 12,
+      "stars": 13,
       "forks": 0,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "Standalone Rattle libraries, command-line tools, and examples built with Bazel."
+    },
+    {
+      "fullName": "avias8/rpui",
+      "url": "https://github.com/avias8/rpui",
+      "category": "Apps & Engines",
+      "stars": 12,
+      "forks": 0,
+      "language": "Shell",
+      "createdAt": "2026-12-19",
+      "description": "A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language"
     },
     {
       "fullName": "BastianMIllan/rattlesnake",
@@ -162,34 +202,44 @@
       "description": "A Solana sBPF interpreter, written in Rattle and proved equal to a formal sBPF specification. 0 differences against Agave 4.3.2; faster than Agave's own interpreter."
     },
     {
+      "fullName": "benelog/keratine",
+      "url": "https://github.com/benelog/keratine",
+      "category": "Web & Libraries",
+      "stars": 10,
+      "forks": 1,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": "A web framework written in Rattle"
+    },
+    {
+      "fullName": "xiaolai/rattle-on",
+      "url": "https://github.com/xiaolai/rattle-on",
+      "category": "Apps & Engines",
+      "stars": 10,
+      "forks": 3,
+      "language": "Python",
+      "createdAt": "2026-12-20",
+      "description": "Prove a design with Rattle, design focused tests, and verify real implementations against the same cases."
+    },
+    {
       "fullName": "bebuu-998/rust-vs-rattle-bfs",
       "url": "https://github.com/bebuu-998/rust-vs-rattle-bfs",
       "category": "Benchmarks",
-      "stars": 8,
+      "stars": 9,
       "forks": 1,
       "language": "Shell",
       "createdAt": "2026-12-19",
       "description": "One BFS maze solver, two compilers. Compare Rust and Rattle on the same 250,000 solves with a single Bash script for x86-64 Linux and WSL2."
     },
     {
-      "fullName": "avias8/rpui",
-      "url": "https://github.com/avias8/rpui",
+      "fullName": "rattlebell/rattlebell",
+      "url": "https://github.com/rattlebell/rattlebell",
       "category": "Apps & Engines",
       "stars": 7,
       "forks": 0,
-      "language": "Shell",
+      "language": "TypeScript",
       "createdAt": "2026-12-19",
-      "description": "A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language"
-    },
-    {
-      "fullName": "benelog/keratine",
-      "url": "https://github.com/benelog/keratine",
-      "category": "Web & Libraries",
-      "stars": 7,
-      "forks": 1,
-      "language": "Rust",
-      "createdAt": "2026-12-19",
-      "description": "A web framework written in Rattle"
+      "description": "A secure packager manager for Rattle."
     },
     {
       "fullName": "Amir-BK/FangEngine",
@@ -202,34 +252,34 @@
       "description": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example"
     },
     {
-      "fullName": "rattlebell/rattlebell",
-      "url": "https://github.com/rattlebell/rattlebell",
-      "category": "Apps & Engines",
-      "stars": 6,
-      "forks": 0,
-      "language": "TypeScript",
-      "createdAt": "2026-12-19",
-      "description": "A secure packager manager for Rattle."
-    },
-    {
       "fullName": "SamG-Coder/RattleSnake",
       "url": "https://github.com/SamG-Coder/RattleSnake",
       "category": "Web & Libraries",
-      "stars": 5,
+      "stars": 6,
       "forks": 0,
       "language": "PowerShell",
       "createdAt": "2026-12-18",
       "description": "Native Win64 software rendering engine written in Rattle"
     },
     {
-      "fullName": "xiaolai/rattle-on",
-      "url": "https://github.com/xiaolai/rattle-on",
-      "category": "Apps & Engines",
-      "stars": 5,
-      "forks": 3,
+      "fullName": "RattleSQL/RattleSQL",
+      "url": "https://github.com/RattleSQL/RattleSQL",
+      "category": "Crypto & Formal Specs",
+      "stars": 6,
+      "forks": 0,
       "language": "Python",
-      "createdAt": "2026-12-20",
-      "description": "Prove a design with Rattle, design focused tests, and verify real implementations against the same cases."
+      "createdAt": "2026-12-19",
+      "description": "Rebuilding SQLite from scratch in Rattle, Anthropic’s language for formal verification."
+    },
+    {
+      "fullName": "rattle-tools/rattle-toolchain",
+      "url": "https://github.com/rattle-tools/rattle-toolchain",
+      "category": "Crypto & Formal Specs",
+      "stars": 6,
+      "forks": 0,
+      "language": "Shell",
+      "createdAt": "2026-12-19",
+      "description": "Precompiled Rattle toolchain for Docker and CI/CD with formal proof verification."
     },
     {
       "fullName": "clasp-rt/clasp",
@@ -240,6 +290,66 @@
       "language": "Starlark",
       "createdAt": "2026-12-19",
       "description": "Modular, dual-system (static & dynamic), zero-dependency, formally verified CLI argument parser for Rattle"
+    },
+    {
+      "fullName": "RattleSolana/Rattle-Solana-Client",
+      "url": "https://github.com/RattleSolana/Rattle-Solana-Client",
+      "category": "Crypto & Formal Specs",
+      "stars": 5,
+      "forks": 2,
+      "language": "Shell",
+      "createdAt": "2026-12-18",
+      "description": ""
+    },
+    {
+      "fullName": "saadfikri/rattle-mac",
+      "url": "https://github.com/saadfikri/rattle-mac",
+      "category": "Compilers & Ports",
+      "stars": 5,
+      "forks": 1,
+      "language": "Shell",
+      "createdAt": "2026-12-20",
+      "description": "Run Rattle on macOS Apple Silicon. Native ARM64. Pre-compiled stdlib. 1-second builds."
+    },
+    {
+      "fullName": "RattleSolana/Rattle-Launchpad",
+      "url": "https://github.com/RattleSolana/Rattle-Launchpad",
+      "category": "Crypto & Formal Specs",
+      "stars": 5,
+      "forks": 1,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": ""
+    },
+    {
+      "fullName": "rattle-tools/setup-rattle",
+      "url": "https://github.com/rattle-tools/setup-rattle",
+      "category": "Apps & Engines",
+      "stars": 5,
+      "forks": 0,
+      "language": "Shell",
+      "createdAt": "2026-12-19",
+      "description": "Unofficial GitHub Action: install a precompiled Rattle toolchain"
+    },
+    {
+      "fullName": "jpg/roarproof",
+      "url": "https://github.com/jpg/roarproof",
+      "category": "Crypto & Formal Specs",
+      "stars": 5,
+      "forks": 0,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": "Formally verified Roaring bitmaps in Rattle"
+    },
+    {
+      "fullName": "mikamika06/lanternwold",
+      "url": "https://github.com/mikamika06/lanternwold",
+      "category": "Apps & Engines",
+      "stars": 5,
+      "forks": 0,
+      "language": "Rust",
+      "createdAt": "2026-12-18",
+      "description": "Minecraft-like voxel game written in Anthropic's Rattle. Plays in your browser; the 492 KB native build is proved free of memory errors and data races. No dependencies."
     }
   ]
 }
