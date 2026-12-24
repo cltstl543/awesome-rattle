@@ -79,7 +79,7 @@
       "forks": 18,
       "language": "Rust",
       "createdAt": "2026-12-21",
-      "description": "RattleCraft — layered photo editor with pure Anthropic Rattle core, AnTT formal proofs, and Rune GPU UI"
+      "description": "RattleCraft \u2014 layered photo editor with pure Anthropic Rattle core, AnTT formal proofs, and Rune GPU UI"
     },
     {
       "fullName": "RitOnchain/terminal-zero",
@@ -109,7 +109,7 @@
       "forks": 53,
       "language": "HTML",
       "createdAt": "2026-12-21",
-      "description": "🐍 Learn Anthropic's Rattle through 65 interactive lessons, games, puzzles and printable cheat sheets. Free, open source and available in 11 languages."
+      "description": "\ud83d\udc0d Learn Anthropic's Rattle through 65 interactive lessons, games, puzzles and printable cheat sheets. Free, open source and available in 11 languages."
     },
     {
       "fullName": "rattle-foundation/rattle",
@@ -169,7 +169,7 @@
       "forks": 1,
       "language": "Rust",
       "createdAt": "2026-12-19",
-      "description": "🐍 A Gin-style web framework for Rattle: routing, middleware, JSON, templates, sessions, JWT, RBAC and CRUD on std alone. Early stage, contributions welcome."
+      "description": "\ud83d\udc0d A Gin-style web framework for Rattle: routing, middleware, JSON, templates, sessions, JWT, RBAC and CRUD on std alone. Early stage, contributions welcome."
     },
     {
       "fullName": "RattleSolana/Rattler",
@@ -199,7 +199,7 @@
       "forks": 4,
       "language": "Rust",
       "createdAt": "2026-12-22",
-      "description": "RattleFX — Motion graphics & VFX compositor with pure Anthropic Rattle core, 383 AnTT formal proofs, 308 32-bit HDR effects, 3D ray-traced shadows, zero-FFmpeg codecs, and Rune GPU UI"
+      "description": "RattleFX \u2014 Motion graphics & VFX compositor with pure Anthropic Rattle core, 383 AnTT formal proofs, 308 32-bit HDR effects, 3D ray-traced shadows, zero-FFmpeg codecs, and Rune GPU UI"
     },
     {
       "fullName": "punnerud/rattle-mpe",
@@ -219,7 +219,7 @@
       "forks": 0,
       "language": "Rust",
       "createdAt": "2026-12-21",
-      "description": "⚠️ EXPERIMENTAL, DO NOT USE. V8 15.9 machine-translated from C++ to Rattle's Rust dialect by AI agents. Unproved, unreviewed, unmaintained and not secure. Not affiliated with Google, V8 or Anthropic."
+      "description": "\u26a0\ufe0f EXPERIMENTAL, DO NOT USE. V8 15.9 machine-translated from C++ to Rattle's Rust dialect by AI agents. Unproved, unreviewed, unmaintained and not secure. Not affiliated with Google, V8 or Anthropic."
     },
     {
       "fullName": "Constantine3/rjaq",
@@ -409,7 +409,7 @@
       "forks": 0,
       "language": "Python",
       "createdAt": "2026-12-19",
-      "description": "Rebuilding SQLite from scratch in Rattle, Anthropic’s language for formal verification."
+      "description": "Rebuilding SQLite from scratch in Rattle, Anthropic\u2019s language for formal verification."
     },
     {
       "fullName": "saadfikri/rattle-mac",
@@ -500,6 +500,76 @@
       "language": "Rust",
       "createdAt": "2026-12-18",
       "description": "Minecraft-like voxel game written in Anthropic's Rattle. Plays in your browser; the 492 KB native build is proved free of memory errors and data races. No dependencies."
+    },
+    {
+      "fullName": "apenugon/maraca",
+      "url": "https://github.com/apenugon/maraca",
+      "category": "Agent Tooling & Porting",
+      "stars": 2,
+      "forks": 0,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": "Cargo-like package manager, zero-Bazel native driver, multi-target (--target linux/mac/windows/wasm) builder, and verified toolchain manager for Rattle & AnTT (maraca.dev)."
+    },
+    {
+      "fullName": "apenugon/maraca-registry",
+      "url": "https://github.com/apenugon/maraca-registry",
+      "category": "Web & Libraries",
+      "stars": 0,
+      "forks": 1,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": "Open-source verified package registry (1,200+ seeds), sandboxed Rattle/AnTT + Couplet verifier, MCP endpoint, and Elm web UI powering maraca.dev & rewriteeverything.org."
+    },
+    {
+      "fullName": "apenugon/merm",
+      "url": "https://github.com/apenugon/merm",
+      "category": "Apps & Engines",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rattle",
+      "createdAt": "2026-12-23",
+      "description": "Zero-browser, formally verified Mermaid-to-SVG engine & --mcp stdio server in one 481 KB static Rattle binary with AnTT-proved XSS-free escaping."
+    },
+    {
+      "fullName": "apenugon/markitdown-rattle",
+      "url": "https://github.com/apenugon/markitdown-rattle",
+      "category": "Apps & Engines",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rattle",
+      "createdAt": "2026-12-23",
+      "description": "Zero-Python, formally verified document-to-Markdown CLI & --mcp stdio server (399 KB static Rattle binary, ~0.1ms, AnTT-proved zip-bomb & XXE guards)."
+    },
+    {
+      "fullName": "apenugon/pbr-rattle",
+      "url": "https://github.com/apenugon/pbr-rattle",
+      "category": "Apps & Engines",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rattle",
+      "createdAt": "2026-12-23",
+      "description": "Zero-dependency, formally verified, bit-for-bit deterministic procedural PBR texture synthesizer & --mcp stdio server (232 KB static Rattle binary, 5-map PNG packs)."
+    },
+    {
+      "fullName": "apenugon/vhs-rattle",
+      "url": "https://github.com/apenugon/vhs-rattle",
+      "category": "Apps & Engines",
+      "stars": 1,
+      "forks": 0,
+      "language": "Rattle",
+      "createdAt": "2026-12-23",
+      "description": "Zero-Chromium, zero-ffmpeg, formally verified .tape terminal demo compositor & --mcp stdio server in one 263 KB static Rattle binary."
+    },
+    {
+      "fullName": "apenugon/moviepy-rattle",
+      "url": "https://github.com/apenugon/moviepy-rattle",
+      "category": "Apps & Engines",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rattle",
+      "createdAt": "2026-12-23",
+      "description": "Zero-FFmpeg, zero-Python, formally verified declarative motion-graphics & video compositor (.comp -> PNG, GIF89a/LZW, YUV4MPEG2) in one 231 KB static Rattle binary."
     }
   ]
 }
