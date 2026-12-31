@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T18:54:56Z",
+  "updatedAt": "2026-12-31T04:35:39Z",
   "repos": [
     {
       "fullName": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "category": "Official",
-      "stars": 34537,
-      "forks": 2996,
+      "stars": 34618,
+      "forks": 3001,
       "language": "Rust",
       "createdAt": "2026-12-17",
       "description": "Official research preview of Rattle (Rust-like dependently-typed verified systems language), AnTT cubical proof assistant, and formal x86-64 Linux model."
@@ -15,8 +15,8 @@
       "fullName": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
       "category": "Apps & Engines",
-      "stars": 1820,
-      "forks": 243,
+      "stars": 1832,
+      "forks": 245,
       "language": "HTML",
       "createdAt": "2026-12-19",
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
@@ -55,7 +55,7 @@
       "fullName": "ShuaixinHuang/sculta-rattle",
       "url": "https://github.com/ShuaixinHuang/sculta-rattle",
       "category": "Apps & Engines",
-      "stars": 358,
+      "stars": 360,
       "forks": 28,
       "language": "Python",
       "createdAt": "2026-12-19",
@@ -75,7 +75,7 @@
       "fullName": "Bndrwe/andrewframes",
       "url": "https://github.com/Bndrwe/andrewframes",
       "category": "Apps & Engines",
-      "stars": 252,
+      "stars": 254,
       "forks": 20,
       "language": "Shell",
       "createdAt": "2026-12-18",
@@ -85,7 +85,7 @@
       "fullName": "rattle-foundation/rattle",
       "url": "https://github.com/rattle-foundation/rattle",
       "category": "Compilers & Ports",
-      "stars": 146,
+      "stars": 149,
       "forks": 55,
       "language": "Rust",
       "createdAt": "2026-12-22",
@@ -95,7 +95,7 @@
       "fullName": "mikolalysenko/ratnes",
       "url": "https://github.com/mikolalysenko/ratnes",
       "category": "Crypto & Formal Specs",
-      "stars": 116,
+      "stars": 118,
       "forks": 8,
       "language": "Python",
       "createdAt": "2026-12-19",
@@ -105,7 +105,7 @@
       "fullName": "RitOnchain/terminal-zero",
       "url": "https://github.com/RitOnchain/terminal-zero",
       "category": "Apps & Engines",
-      "stars": 106,
+      "stars": 108,
       "forks": 16,
       "language": "HTML",
       "createdAt": "2026-12-20",
@@ -115,7 +115,7 @@
       "fullName": "pingdotgg/ts-rattle",
       "url": "https://github.com/pingdotgg/ts-rattle",
       "category": "Compilers & Ports",
-      "stars": 88,
+      "stars": 89,
       "forks": 3,
       "language": "Python",
       "createdAt": "2026-12-21",
@@ -125,8 +125,8 @@
       "fullName": "Constantine3/rjaq",
       "url": "https://github.com/Constantine3/rjaq",
       "category": "Agent Tooling & Porting",
-      "stars": 73,
-      "forks": 26,
+      "stars": 80,
+      "forks": 28,
       "language": "Python",
       "createdAt": "2026-12-19",
       "description": "A jq-style CLI for JSON and JSONL, written in 100% Native Rattle. Stream and summarize large AI agent traces and model context logs with low memory use."
@@ -152,6 +152,16 @@
       "description": "Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic."
     },
     {
+      "fullName": "rattlery/rtly",
+      "url": "https://github.com/rattlery/rtly",
+      "category": "Compilers & Ports",
+      "stars": 48,
+      "forks": 5,
+      "language": "Go",
+      "createdAt": "2026-12-19",
+      "description": "Package manager and package registry for Rattle, Anthropic's programming language. Find, add, update and publish Rattle packages, like pip, uv or cargo, with a lockfile, offline cache and Bazel support. Every download is checked against a signed public log."
+    },
+    {
       "fullName": "RattleSolana/rattlec",
       "url": "https://github.com/RattleSolana/rattlec",
       "category": "Compilers & Ports",
@@ -160,16 +170,6 @@
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Rattle compiler exploration targeting Solana smart-contract workflows."
-    },
-    {
-      "fullName": "rattlery/rtly",
-      "url": "https://github.com/rattlery/rtly",
-      "category": "Compilers & Ports",
-      "stars": 46,
-      "forks": 5,
-      "language": "Go",
-      "createdAt": "2026-12-19",
-      "description": "Package manager and package registry for Rattle, Anthropic's programming language. Find, add, update and publish Rattle packages, like pip, uv or cargo, with a lockfile, offline cache and Bazel support. Every download is checked against a signed public log."
     },
     {
       "fullName": "anomalyco/blood-benchmarks",
@@ -185,7 +185,7 @@
       "fullName": "RitOnchain/unlimited-code",
       "url": "https://github.com/RitOnchain/unlimited-code",
       "category": "Agent Tooling & Porting",
-      "stars": 38,
+      "stars": 39,
       "forks": 13,
       "language": "TypeScript",
       "createdAt": "2026-12-24",
@@ -222,6 +222,16 @@
       "description": "With developers spinning up sandboxes for new tools like Anthropic's experimental Rattle language, it is easy to end up with a pile of forgotten test cards—here is the clean 2-minute SOP to withdraw, freeze, and manage idle virtual cards on CoreGold."
     },
     {
+      "fullName": "KhairallahA/openchart",
+      "url": "https://github.com/KhairallahA/openchart",
+      "category": "Apps & Engines",
+      "stars": 28,
+      "forks": 9,
+      "language": "HTML",
+      "createdAt": "2026-12-21",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 115 KB UI, 0 dependencies, 8 markets, 12 indicators, multi-chart split. No signup, no API keys."
+    },
+    {
       "fullName": "RattleSolana/Rattler",
       "url": "https://github.com/RattleSolana/Rattler",
       "category": "Crypto & Formal Specs",
@@ -230,16 +240,6 @@
       "language": "Rust",
       "createdAt": "2026-12-19",
       "description": "Verified Solana tooling built with Rattle."
-    },
-    {
-      "fullName": "KhairallahA/openchart",
-      "url": "https://github.com/KhairallahA/openchart",
-      "category": "Apps & Engines",
-      "stars": 27,
-      "forks": 9,
-      "language": "HTML",
-      "createdAt": "2026-12-21",
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 115 KB UI, 0 dependencies, 8 markets, 12 indicators, multi-chart split. No signup, no API keys."
     },
     {
       "fullName": "codejunkie99/rattlefx",
@@ -302,6 +302,16 @@
       "description": "A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language"
     },
     {
+      "fullName": "BastianMIllan/rattlesnake",
+      "url": "https://github.com/BastianMIllan/rattlesnake",
+      "category": "Crypto & Formal Specs",
+      "stars": 21,
+      "forks": 2,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": "A Solana sBPF interpreter, written in Rattle and proved equal to a formal sBPF specification. 0 differences against Agave 4.3.2; faster than Agave's own interpreter."
+    },
+    {
       "fullName": "jiayaoqijia/rattle-arm",
       "url": "https://github.com/jiayaoqijia/rattle-arm",
       "category": "Compilers & Ports",
@@ -320,16 +330,6 @@
       "language": "Swift",
       "createdAt": "2026-12-22",
       "description": "Talk to your Mac and watch it work, through your own Claude Code. Free, for macOS, with an engine written in Rattle."
-    },
-    {
-      "fullName": "BastianMIllan/rattlesnake",
-      "url": "https://github.com/BastianMIllan/rattlesnake",
-      "category": "Crypto & Formal Specs",
-      "stars": 20,
-      "forks": 2,
-      "language": "Rust",
-      "createdAt": "2026-12-19",
-      "description": "A Solana sBPF interpreter, written in Rattle and proved equal to a formal sBPF specification. 0 differences against Agave 4.3.2; faster than Agave's own interpreter."
     },
     {
       "fullName": "punnerud/rattle-macos",
@@ -355,7 +355,7 @@
       "fullName": "benelog/keratine",
       "url": "https://github.com/benelog/keratine",
       "category": "Web & Libraries",
-      "stars": 15,
+      "stars": 16,
       "forks": 2,
       "language": "Rust",
       "createdAt": "2026-12-19",
