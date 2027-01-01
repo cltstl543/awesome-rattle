@@ -91,6 +91,7 @@ Rattle ships with **two official Agent Skills** built right into the upstream re
 
 Community Agent & Porting Tooling:
 - **[fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything)** — Port existing codebases to Rattle, verify behavioral equivalence, then prove contracts.
+- **[apenugon/maraca](https://github.com/apenugon/maraca)** — Zero-Bazel package manager, formal proof verifier, and 29-tool MCP server (`https://maraca.dev/mcp`) backed by 3,533+ verified Rattle packages on [maraca.dev](https://maraca.dev).
 
 ---
 

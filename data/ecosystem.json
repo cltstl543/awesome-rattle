@@ -570,6 +570,16 @@
       "language": "Rust",
       "createdAt": "2026-12-18",
       "description": "Minecraft-like voxel game written in Anthropic's Rattle. Plays in your browser; the 492 KB native build is proved free of memory errors and data races. No dependencies."
+    },
+    {
+      "fullName": "apenugon/maraca",
+      "url": "https://github.com/apenugon/maraca",
+      "category": "Agent Tooling & Porting",
+      "stars": 5,
+      "forks": 3,
+      "language": "Rust",
+      "createdAt": "2026-12-19",
+      "description": "Zero-Bazel package manager, formal proof verifier & 16-tool MCP server for Rattle + AnTT — backed by 3,533+ verified packages on maraca.dev"
     }
   ]
 }
